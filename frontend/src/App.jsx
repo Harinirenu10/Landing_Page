@@ -1,4 +1,4 @@
-import { useState, useRef } from 'react';
+﻿import { useState, useRef } from 'react';
 import './App.css';
 
 function App() {
@@ -49,20 +49,20 @@ function App() {
       <div className="journey-label">THE JOURNEY</div>
       <div className="journey">
         <div className="step"><div className="circle"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M6 12h4"/><path d="M8 10v4"/><path d="M15 13h.01"/><path d="M18 11h.01"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></svg></div><span>Play</span></div>
-        <div className="arrow">→</div>
+        <div className="arrow">â†’</div>
         <div className="step"><div className="circle"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg></div><span>Learn</span></div>
-        <div className="arrow">→</div>
+        <div className="arrow">â†’</div>
         <div className="step"><div className="circle"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></div><span>Intent</span></div>
-        <div className="arrow">→</div>
+        <div className="arrow">â†’</div>
         <div className="step"><div className="circle"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></div><span>SBI Product</span></div>
-        <div className="arrow">→</div>
+        <div className="arrow">â†’</div>
         <div className="step"><div className="circle"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></div><span>Onboarding</span></div>
       </div>
-      <button type="button" className="cta" onClick={() => showToast("Loading your first challenge\u2026")}>
+      <button type="button" className="cta" onClick={() => window.open("https://moneyverse-9oma.onrender.com", "_blank")}>
         Play &amp; Start Your Journey
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
       </button>
-      <div className="meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg> 2 min &nbsp;•&nbsp; No signup to try</div>
+      <div className="meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg> 2 min &nbsp;â€¢&nbsp; No signup to try</div>
     </div>
 
     {/* BUSINESSES */}
@@ -91,13 +91,13 @@ function App() {
       <div className="journey-label">THE JOURNEY</div>
       <div className="journey">
         <div className="step"><div className="circle"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.859a10 10 0 0 1 14 0"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/></svg></div><span>Signal</span></div>
-        <div className="arrow">→</div>
+        <div className="arrow">â†’</div>
         <div className="step"><div className="circle"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg></div><span>Qualify</span></div>
-        <div className="arrow">→</div>
+        <div className="arrow">â†’</div>
         <div className="step"><div className="circle"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 20a6 6 0 0 0-12 0"/><circle cx="12" cy="10" r="4"/><circle cx="12" cy="12" r="10"/></svg></div><span>Engage</span></div>
-        <div className="arrow">→</div>
+        <div className="arrow">â†’</div>
         <div className="step"><div className="circle"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></div><span>SBI Product</span></div>
-        <div className="arrow">→</div>
+        <div className="arrow">â†’</div>
         <div className="step"><div className="circle"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></div><span>Onboarding</span></div>
       </div>
       <button type="button" className="cta" onClick={() => showToast("Opening the live lead dashboard\u2026")}>
@@ -133,20 +133,20 @@ function App() {
       <div className="journey-label">THE JOURNEY</div>
       <div className="journey">
         <div className="step"><div className="circle"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></div><span>Talk</span></div>
-        <div className="arrow">→</div>
+        <div className="arrow">â†’</div>
         <div className="step"><div className="circle"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></div><span>Understand</span></div>
-        <div className="arrow">→</div>
+        <div className="arrow">â†’</div>
         <div className="step"><div className="circle"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2h0a3.13 3.13 0 0 1 3 3.88Z"/></svg></div><span>Recommend</span></div>
-        <div className="arrow">→</div>
+        <div className="arrow">â†’</div>
         <div className="step"><div className="circle"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></div><span>SBI Product</span></div>
-        <div className="arrow">→</div>
+        <div className="arrow">â†’</div>
         <div className="step"><div className="circle"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></div><span>Onboarding</span></div>
       </div>
-      <button type="button" className="cta" onClick={() => showToast("Connecting you with Finguru\u2026")}>
+      <button type="button" className="cta" onClick={() => window.open("https://finguru-onboarding-frontend.harinirenu10.workers.dev/#/finguru/chat", "_blank")}>
         Talk to Finguru
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
       </button>
-      <div className="meta"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg> Instant &nbsp;•&nbsp; In your language</div>
+      <div className="meta"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg> Instant &nbsp;â€¢&nbsp; In your language</div>
     </div>
 
   </div>
@@ -156,17 +156,17 @@ function App() {
       <div className="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
       <div className="c-text">Every journey begins<br/>with intent and trust.</div>
     </div>
-    <div className="c-arrow">→</div>
+    <div className="c-arrow">â†’</div>
     <div className="c-item">
       <div className="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></div>
       <div className="c-text">Relevant<br/>SBI Product</div>
     </div>
-    <div className="c-arrow">→</div>
+    <div className="c-arrow">â†’</div>
     <div className="c-item">
       <div className="c-icon" style={{background: '#17b3c4'}}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></div>
       <div className="c-text">Conversational<br/>Onboarding</div>
     </div>
-    <div className="c-arrow">→</div>
+    <div className="c-arrow">â†’</div>
     <div className="c-item">
       <div className="c-icon" style={{background: '#1a56db'}}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div>
       <div className="c-text">Secure. Compliant.<br/>Built for Scale.</div>
