@@ -100,7 +100,7 @@ function App() {
         <div className="arrow">→</div>
         <div className="step"><div className="circle"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></div><span>Onboarding</span></div>
       </div>
-      <button type="button" className="cta" onClick={() => window.open("https://lead-gen-mfgq.onrender.com", "_blank")}>
+      <button type="button" className="cta" onClick={() => window.open("https://lead-gen-frontend-vewd.onrender.com", "_blank")}>
         Access Lead Intelligence
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
       </button>
